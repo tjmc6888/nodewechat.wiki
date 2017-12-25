@@ -7,6 +7,5 @@ Welcome to the nodewechat wiki!
 * 培养成就感
 
 
-***
-现在开始吧
-**_不必u秘鲁币hiuiuighiibbhbh_**
+# 工具
+**工欲善其事，必先利其器**
